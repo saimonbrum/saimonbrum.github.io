@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="pt-BR" data-accent="red">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Case — Automação de Cotação de Seguros · Saimon Brum</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/case.css">
+</head>
+<body class="case-page">
+
+<!-- ============ NAV ============ -->
+<nav class="nav">
+  <div class="nav-l">
+    <div class="avatar">
+      <svg viewBox="0 0 42 42">
+        <rect width="42" height="42" fill="#0b1930"/>
+        <circle cx="21" cy="16" r="7" fill="#f4efe6"/>
+        <path d="M6 42 C 6 30, 36 30, 36 42 Z" fill="#f4efe6"/>
+        <path d="M14 13 Q 21 6 28 13 Q 28 9 21 8 Q 14 9 14 13 Z" fill="#1a1a1a"/>
+        <rect x="14" y="22" width="14" height="3" fill="#1a1a1a" rx="1"/>
+      </svg>
+    </div>
+    <div class="who">
+      <b>Saimon Brum</b>
+      <span>Design Estratégico · Design de Serviço · UX</span>
+    </div>
+  </div>
+  <a class="back" href="index.html">← Voltar</a>
+</nav>
+
+<!-- ============ BARRA DE PROGRESSO ============ -->
+<div class="progress-wrap">
+  <div class="progress">
+    <div class="bar" id="progress-bar"></div>
+  </div>
+</div>
+
+<!-- ============ HEADER ============ -->
+<header class="case-hd" id="top">
+  <div class="case-meta">
+    <span class="dot">● CASE · 01</span>
+    <span>Cooperativa de crédito</span>
+    <span>Processos · Seguros</span>
+    <span>2024 – 2025</span>
+  </div>
+  <h1 class="case-title">
+    Automação de Cotação<br/>de <span class="red">Seguros</span>
+  </h1>
+  <p class="case-lede">
+    R$ 5 mil/mês em um fornecedor externo para uma tarefa manual e frágil.
+    A pergunta era "como automatizar"<em> e como construir capacidade interna</em> sem quebrar.
+  </p>
+  <div class="case-chips">
+    <span class="chip red">Design de Serviço</span>
+    <span class="chip">Mapeamento AS-IS / TO-BE</span>
+    <span class="chip">Automação · Python</span>
+    <span class="chip">IA &amp; Agentes</span>
+    <span class="chip">Compliance · Bacen</span>
+  </div>
+</header>
+
+<!-- ============ TOPSTRIP ============ -->
+<div class="topstrip">
+  <div>
+    <span class="k">Papel</span>
+    <span class="v">Designer de Serviços e Processos</span>
+  </div>
+  <div>
+    <span class="k">Duração</span>
+    <span class="v">3 frentes · paralelas por 3 mêses</span>
+  </div>
+  <div>
+    <span class="k">Redução</span>
+    <span class="v red">−65% de custos de cotação</span>
+  </div>
+</div>
+
+<!-- ============ BODY: TOC + CAPÍTULOS ============ -->
+<div class="case-body">
+
+  <!-- TOC lateral -->
+  <aside class="toc" id="toc">
+    <div class="toc-lbl">↳ Capítulos</div>
+    <a href="#contexto"    class="active"><span class="n">01</span><span>Contexto</span></a>
+    <a href="#desafio"             ><span class="n">02</span><span>O Desafio</span></a>
+    <a href="#estrategia"          ><span class="n">03</span><span>Estratégia</span></a>
+    <a href="#execucao"            ><span class="n">04</span><span>Execução</span></a>
+    <a href="#aprendizado"         ><span class="n">05</span><span>Aprendizados</span></a>
+    <a href="#resultados"          ><span class="n">06</span><span>Resultados</span></a>
+  </aside>
+
+  <main>
+
+    <!-- ===== 01 · CONTEXTO ===== -->
+    <section class="chapter" id="contexto">
+      <div class="ch-lbl"><span class="n">01</span>Contexto</div>
+      <h2 class="ch-title">Um processo caro,<br/><span class="dim">frágil</span> e <em>dependente</em>.</h2>
+      <div class="prose">
+        <p class="drop">
+          Trabalhei na área de <strong>Processos</strong> de uma cooperativa de crédito, como analista responsável pelo
+          redesign de serviços internos, mapeamento de jornadas, entrevistas com stakeholders e documentação
+          de processos para auditoria do Banco Central.
+        </p>
+        <p>
+          Neste projeto, atendi a área de <strong>Seguros</strong>. Mensalmente, cerca de <strong>R$ 5.000</strong> eram gastos com
+          uma empresa terceirizada para cotar seguros residenciais e de automóvel para os associados com
+          apólices próximas do vencimento. O processo era inteiramente manual: um analista acessava múltiplos
+          sistemas, baixava documentos, conferia informações e preenchia dados num multicotador interno —
+          para só então encaminhar as cotações para a equipe de seguros entrar em contato com o associado.
+        </p>
+        <p>
+          O custo era recorrente, o processo favorecia erros, e a dependência de um fornecedor externo
+          trazia <em>custos elevados</em>.
+        </p>
+      </div>
+
+      <!-- FIG. 01 · AS-IS -->
+      <div class="diag">
+        <div class="cap">
+          <span class="lbl">FIG. 01 · AS-IS</span>
+          <span>4 etapas externas · 1 interna</span>
+        </div>
+        <svg viewBox="0 0 760 180">
+          <line x1="60" y1="90" x2="700" y2="90" stroke="#e3d8c6" stroke-width="1" stroke-dasharray="4 4"/>
+          <!-- Nó 01 -->
+          <circle cx="60" cy="90" r="22" fill="#f4efe6" stroke="#0b1930" stroke-width="2"/>
+          <text x="60" y="94" text-anchor="middle" font-family="Archivo Black" font-size="12" fill="#0b1930">01</text>
+          <text x="60" y="140" text-anchor="middle" font-family="Archivo Black" font-size="13" fill="#0b1930">EMPRESA</text>
+          <text x="60" y="158" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#7a869c">Externa</text>
+          <path d="M 82 90 L 216 90" stroke="#e23b2a" stroke-width="1.5" marker-end="url(#arr)"/>
+          <!-- Nó 02 -->
+          <circle cx="220" cy="90" r="22" fill="#f4efe6" stroke="#0b1930" stroke-width="2"/>
+          <text x="220" y="94" text-anchor="middle" font-family="Archivo Black" font-size="12" fill="#0b1930">02</text>
+          <text x="220" y="140" text-anchor="middle" font-family="Archivo Black" font-size="13" fill="#0b1930">DENODO</text>
+          <text x="220" y="158" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#7a869c">Database</text>
+          <path d="M 242 90 L 356 90" stroke="#e23b2a" stroke-width="1.5" marker-end="url(#arr)"/>
+          <!-- Nó 03 -->
+          <circle cx="380" cy="90" r="22" fill="#f4efe6" stroke="#0b1930" stroke-width="2"/>
+          <text x="380" y="94" text-anchor="middle" font-family="Archivo Black" font-size="12" fill="#0b1930">03</text>
+          <text x="380" y="140" text-anchor="middle" font-family="Archivo Black" font-size="13" fill="#0b1930">SITES</text>
+          <text x="380" y="158" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#7a869c">5 sites</text>
+          <path d="M 402 90 L 516 90" stroke="#e23b2a" stroke-width="1.5" marker-end="url(#arr)"/>
+          <!-- Nó 04 -->
+          <circle cx="540" cy="90" r="22" fill="#f4efe6" stroke="#0b1930" stroke-width="2"/>
+          <text x="540" y="94" text-anchor="middle" font-family="Archivo Black" font-size="12" fill="#0b1930">04</text>
+          <text x="540" y="140" text-anchor="middle" font-family="Archivo Black" font-size="13" fill="#0b1930">MULTICOTADOR</text>
+          <text x="540" y="158" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#7a869c">Interno</text>
+          <path d="M 562 90 L 676 90" stroke="#e23b2a" stroke-width="1.5" marker-end="url(#arr)"/>
+          <!-- Nó 05 -->
+          <circle cx="700" cy="90" r="22" fill="#f4efe6" stroke="#0b1930" stroke-width="2"/>
+          <text x="700" y="94" text-anchor="middle" font-family="Archivo Black" font-size="12" fill="#0b1930">05</text>
+          <text x="700" y="140" text-anchor="middle" font-family="Archivo Black" font-size="13" fill="#0b1930">COOPERATIVA</text>
+          <text x="700" y="158" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#7a869c">Seguros</text>
+          <!-- Labels -->
+          <g font-family="JetBrains Mono" font-size="10" fill="#7a869c" letter-spacing="2">
+            <text x="40" y="40">↳ INÍCIO</text>
+            <text x="660" y="40">FIM →</text>
+          </g>
+          <defs>
+            <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M0 0 L 10 5 L 0 10 z" fill="#e23b2a"/>
+            </marker>
+          </defs>
+        </svg>
+        <div class="fignote">Cotação externa, ligação interna.</div>
+      </div>
+    </section>
+
+    <!-- ===== 02 · DESAFIO ===== -->
+    <section class="chapter" id="desafio">
+      <div class="ch-lbl"><span class="n">02</span>O Desafio</div>
+      <h2 class="ch-title">Decidir o que era possível <em>automatizar</em>.</h2>
+      <div class="prose">
+        <p>
+          A questão central era decidir <strong>o que construir internamente</strong> para substituir um fornecedor externo, considerando
+          restrições técnicas das seguradoras, requisitos de segurança das APIs internas da cooperativa
+          e compliance com as diretrizes de auditoria.
+        </p>
+        <p>
+          Manter o modelo atual tinha um custo claro: R$ 5.000/mês, dependência de terceiros e um processo
+          que não escalava. Construir internamente exigia <em>entender o que era tecnicamente viável
+          antes de qualquer comprometimento</em> com a área solicitante.
+        </p>
+      </div>
+      <div class="pull">
+        "Antes de fechar o escopo, <span class="red">entender</span><br/>as restrições."
+      </div>
+    </section>
+
+    <!-- ===== 03 · ESTRATÉGIA ===== -->
+    <section class="chapter" id="estrategia">
+      <div class="ch-lbl"><span class="n">03</span>Estratégia</div>
+      <h2 class="ch-title">Redefinir o escopo <br/>antes de <em>definir</em> o entregável.</h2>
+      <div class="prose">
+        <p>
+          A primeira decisão foi <strong>não fechar escopo antes de entender as restrições</strong>. Antes de propor
+          qualquer solução, conduzi três movimentos em paralelo.
+        </p>
+      </div>
+      <div class="moves">
+        <div class="move">
+          <div class="m-n">MOV · 01</div>
+          <h5>Mapeamento do processo atual</h5>
+          <p>Denodo (banco de dados) → site da seguradora → multicotador → ferramenta de workflow (setor de cotação de seguros). Etapas manuais até chegar para cotação.</p>
+        </div>
+        <div class="move">
+          <div class="m-n">MOV · 02</div>
+          <h5>Benchmark interno</h5>
+          <p>Outras duas cooperativas. Conclusão: APIs das seguradoras duplicavam o Denodo, integração com API não ia funcionar.</p>
+        </div>
+        <div class="move">
+          <div class="m-n">MOV · 03</div>
+          <h5>Delimitação de escopo</h5>
+          <p>Duas seguradoras bloqueavam automação em Python no site. Auto tinha baixa volumetria e alta complexidade. Escopo redefinido junto com área de Seguros.</p>
+        </div>
+      </div>
+      <div class="prose">
+        <p>
+          Com as restrições técnicas mapeadas, a realidade era mais apertada do que o pedido original:
+          <strong> duas das cinco seguradoras não permitiam automação</strong> em seus sites, e seguro de automóvel
+          tinha baixa volumetria com alta complexidade de variáveis.
+        </p>
+      </div>
+      <div class="callout red">
+        <div class="e">Decisão</div>
+        <h4>Cotação residencial, 3 seguradoras, potencial de −R$ 3k/mês.</h4>
+        <p>Essa redefinição foi uma escolha de entregar algo <strong>sustentável</strong>, em vez de um escopo que quebraria nas primeiras semanas de operação.</p>
+      </div>
+    </section>
+
+    <!-- ===== 04 · EXECUÇÃO ===== -->
+    <section class="chapter" id="execucao">
+      <div class="ch-lbl"><span class="n">04</span>Execução</div>
+      <h2 class="ch-title">Onde a complexidade<br/>estava <em>escondida</em>.</h2>
+      <div class="prose">
+        <p>
+          A automação em Python seguia um fluxo direto: consultar o Denodo, identificar segurados com
+          apólice vencendo em 30 dias, acessar o site da seguradora, baixar e interpretar os documentos,
+          preencher o multicotador e abrir o processo de workflow para a área de Seguros.
+        </p>
+        <p>
+          O ponto crítico apareceu durante o desenvolvimento: <strong>três fontes de dados, três vocabulários diferentes.</strong>
+        </p>
+        <p>
+          O campo "telefone fixo" existia com nomes distintos no Denodo, nos documentos de cada seguradora
+          e no multicotador interno. Sem uma tabela de-para mapeando essas equivalências, a automação
+          produziria <em>dados inconsistentes</em> — e cotações com informações erradas chegariam para os associados.
+        </p>
+      </div>
+
+      <!-- FIG. 02 · DESENCONTRO DE VOCABULÁRIO -->
+      <div class="diag">
+        <div class="cap">
+          <span class="lbl">FIG. 02 · DESENCONTRO DE VOCABULÁRIO</span>
+          <span>mesmo campo · 4 nomes</span>
+        </div>
+        <svg viewBox="0 0 760 280">
+          <defs>
+            <marker id="arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M0 0 L 10 5 L 0 10 z" fill="#0b1930"/>
+            </marker>
+          </defs>
+          <!-- Seguradora 1 -->
+          <rect x="20" y="30" width="200" height="40" rx="4" fill="#ecdfd0" stroke="#e23b2a" stroke-width="2"/>
+          <text x="32" y="48" font-family="Archivo Black" font-size="12" fill="#0b1930">SEGURADORA 1</text>
+          <text x="32" y="64" font-family="JetBrains Mono" font-size="11" fill="#e23b2a">telefone_residencial</text>
+          <path d="M 220 50 L 380 140" stroke="#e23b2a" stroke-width="1" stroke-dasharray="3 3" opacity="0.7"/>
+          <!-- Seguradora 2 -->
+          <rect x="20" y="90" width="200" height="40" rx="4" fill="#ecdfd0" stroke="#ff6b4d" stroke-width="2"/>
+          <text x="32" y="108" font-family="Archivo Black" font-size="12" fill="#0b1930">SEGURADORA 2</text>
+          <text x="32" y="124" font-family="JetBrains Mono" font-size="11" fill="#ff6b4d">telFixo</text>
+          <path d="M 220 110 L 380 140" stroke="#ff6b4d" stroke-width="1" stroke-dasharray="3 3" opacity="0.7"/>
+          <!-- Denodo -->
+          <rect x="20" y="150" width="200" height="40" rx="4" fill="#ecdfd0" stroke="#7b61ff" stroke-width="2"/>
+          <text x="32" y="168" font-family="Archivo Black" font-size="12" fill="#0b1930">DENODO</text>
+          <text x="32" y="184" font-family="JetBrains Mono" font-size="11" fill="#7b61ff">NR_TEL_FIXO</text>
+          <path d="M 220 170 L 380 140" stroke="#7b61ff" stroke-width="1" stroke-dasharray="3 3" opacity="0.7"/>
+          <!-- Multicotador -->
+          <rect x="20" y="210" width="200" height="40" rx="4" fill="#ecdfd0" stroke="#35d3a3" stroke-width="2"/>
+          <text x="32" y="228" font-family="Archivo Black" font-size="12" fill="#0b1930">MULTICOTADOR</text>
+          <text x="32" y="244" font-family="JetBrains Mono" font-size="11" fill="#35d3a3">telFix</text>
+          <path d="M 220 230 L 380 140" stroke="#35d3a3" stroke-width="1" stroke-dasharray="3 3" opacity="0.7"/>
+          <!-- Tabela de-para -->
+          <rect x="300" y="100" width="180" height="80" rx="6" fill="#0b1930" stroke="#e23b2a" stroke-width="2"/>
+          <text x="390" y="135" text-anchor="middle" font-family="Archivo Black" font-size="14" fill="#f4efe6">TABELA DE-PARA</text>
+          <text x="390" y="158" text-anchor="middle" font-family="JetBrains Mono" font-size="11" fill="#e23b2a">telefone_fixo</text>
+          <!-- Seta para automação -->
+          <path d="M 480 140 L 590 140" stroke="#0b1930" stroke-width="2" marker-end="url(#arr2)"/>
+          <!-- Resultado -->
+          <rect x="600" y="110" width="140" height="60" rx="4" fill="#e23b2a"/>
+          <text x="670" y="138" text-anchor="middle" font-family="Archivo Black" font-size="13" fill="#ffffff">AUTOMAÇÃO</text>
+          <text x="670" y="156" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#ffffff">confiável</text>
+          <!-- Nota de rodapé -->
+          <text x="390" y="240" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#7a869c" letter-spacing="2">↳ TRABALHO SILENCIOSO QUE TORNA O RESTO POSSÍVEL</text>
+        </svg>
+        <div class="fignote">Sem a tabela de-para, a automação existe mas o serviço não funciona — cotações com dados errados chegariam aos associados.</div>
+      </div>
+
+      <div class="prose">
+        <p>
+          Construir essa tabela de-para foi um trabalho <strong>invisível</strong>, mas foi ele que tornou a automação
+          confiável. Sem isso, a entrega técnica existiria, mas o serviço não funcionaria.
+        </p>
+        <p>
+          Após testes internos e validação com a área de Seguros, a automação foi integrada ao fluxo operacional.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== 05 · APRENDIZADOS ===== -->
+    <section class="chapter" id="aprendizado">
+      <div class="ch-lbl"><span class="n">05</span>Aprendizados</div>
+      <h2 class="ch-title">Outros problemas <em>resolvidos</em>.</h2>
+      <div class="prose">
+        <p>
+          Durante a execução, dois problemas estruturais ficaram evidentes. Não eram exclusivos deste projeto,
+          <strong> afetavam todos os projetos da área de Processos.</strong>
+        </p>
+      </div>
+      <div class="pull">
+        Documentação <span class="red">AS-IS</span>:<br/>de 8h para 1h.
+      </div>
+      <div class="prose">
+        <p>
+          A documentação de processo precisa seguir padrões rigorosos para auditoria interna e do Banco Central.
+          O PDD (Documento de Processo) exige diagramas, registro de usuários e sistemas, capturas de tela
+          de cada etapa e planos de contingência. A etapa de documentação AS-IS consumia em média
+          <strong> 8 horas por projeto</strong>.
+        </p>
+        <p>
+          Desenvolvi um fluxo <em>semi-automatizado</em>: o analista grava uma explicação em vídeo percorrendo
+          as telas do processo; um script em HTML extrai capturas em intervalos configuráveis, com preview
+          e ajuste de crop; e um modelo com IA formata a transcrição no padrão do PDD.
+        </p>
+      </div>
+      <div class="micro-metrics">
+        <div class="mm"><b>8h → 1h</b><span>por projeto, documentação AS-IS</span></div>
+        <div class="mm"><b>16</b><span>entregas/mês na área</span></div>
+        <div class="mm"><b>~112h/mês</b><span>economizadas nessa etapa</span></div>
+      </div>
+      <div class="pull">
+        Agente de <span class="red">conferência</span>:<br/>fim das voltas.
+      </div>
+      <div class="prose">
+        <p>
+          Processos retornavam repetidamente do setor de Controles Internos por itens obrigatórios ausentes,
+          usuário impessoal não registrado, caminho de sistema não documentado, captura de tela faltando, etc.
+          Cada volta atrasava a aprovação e consumia tempo de revisão.
+        </p>
+        <p>
+          Mapeei as regras de conferência para <strong>etapas automatizadas e manuais</strong>, e construí um agente
+          que analisa cada etapa do PDD e retorna um resumo do que está faltando <em>antes</em> do documento
+          ser enviado para aprovação.
+        </p>
+      </div>
+      <div class="micro-metrics">
+        <div class="mm"><b>−4</b><span>voltas por projeto</span></div>
+        <div class="mm"><b>−64</b><span>voltas/mês na área</span></div>
+        <div class="mm"><b>1–2</b><span>submissões no agente até aprovação</span></div>
+      </div>
+    </section>
+
+    <!-- ===== 06 · RESULTADOS ===== -->
+    <section class="chapter" id="resultados">
+      <div class="ch-lbl"><span class="n">06</span>Resultados</div>
+      <h2 class="ch-title">Três entregas.<br/>Uma <em>mudança estrutural</em>.</h2>
+      <div class="results">
+        <div class="row-r">
+          <div class="rn">E.01</div>
+          <div class="rt">Automação de cotação</div>
+          <div class="rd">Redução de custo com empresa externa. Capacidade interna operável.</div>
+          <div class="rmv">−65%</div>
+        </div>
+        <div class="row-r">
+          <div class="rn">E.02</div>
+          <div class="rt">Fluxo de documentação AS-IS</div>
+          <div class="rd">8h → 1h por projeto. 112h/mês recuperadas em toda a área.</div>
+          <div class="rmv">−87%</div>
+        </div>
+        <div class="row-r">
+          <div class="rn">E.03</div>
+          <div class="rt">Agente de conferência de PDD</div>
+          <div class="rd">64 voltas/mês eliminadas. Aprovação na 1ª ou 2ª submissão.</div>
+          <div class="rmv">−64/mês</div>
+        </div>
+      </div>
+      <div class="prose" style="margin-top:40px">
+        <p>
+          A automação de seguros resolveu o problema que foi trazido. O impacto mais duradouro veio de outro lugar:
+          ao enfrentar os gargalos de documentação e aprovação que esse projeto expôs,
+          <strong> criei uma infraestrutura que mudou a forma como toda a área opera</strong>, reduzindo retrabalho,
+          acelerando entregas e aumentando a confiabilidade dos processos submetidos à auditoria.
+        </p>
+      </div>
+      <div class="closing">
+        <h3>
+          A entrega foi automatizar uma tarefa.<br/>
+          A entrega extra foi <span class="red">uma área operando diferente</span>.
+        </h3>
+        <div class="rside">
+          <div>Quer conhecer mais sobre o case?</div>
+          <a class="btn-red" href="index.html#contato">
+            Agende um horário
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6h8M6 2l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div><!-- /case-body -->
+
+<!-- ============ NEXT CASE ============ -->
+<div class="next-case">
+  <div>↳ ANTERIOR<br/><span class="c">(primeiro caso)</span></div>
+  <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.15em">01 / 03</div>
+  <a href="index.html">
+    <div style="text-align:right">
+      PRÓXIMO CASO →<br/>
+      <span class="c">Otimização de Agência · Venturus</span>
+    </div>
+  </a>
+</div>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot">
+  <span>whatsapp &nbsp; linkedin &nbsp; email</span>
+  <span class="lg">SGB</span>
+  <span>© 2026</span>
+</footer>
+
+<script src="js/case.js"></script>
+</body>
+</html>
